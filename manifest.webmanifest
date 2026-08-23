@@ -1,0 +1,14 @@
+{
+  "name": "صندوق المقبرة والشادر",
+  "short_name": "الصندوق",
+  "description": "نظام إدارة صندوق المقبرة والشادر متعدد المستخدمين",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f2e8",
+  "theme_color": "#123f31",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

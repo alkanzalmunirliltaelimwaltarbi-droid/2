@@ -1,0 +1,18 @@
+{
+  "rules": {
+    "funds": {
+      "default": {
+        "state": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('funds/default/users').child(auth.uid).child('role').val() == 'accountant'"
+        },
+        "users": {
+          "$uid": {
+            ".read": "auth != null && (auth.uid == $uid || root.child('funds/default/users').child(auth.uid).child('role').val() == 'accountant')",
+            ".write": "auth != null && (root.child('funds/default/users').child(auth.uid).child('role').val() == 'accountant' || (auth.uid == $uid && !data.exists() && !root.child('funds/default/users').exists()))"
+          }
+        }
+      }
+    }
+  }
+}
